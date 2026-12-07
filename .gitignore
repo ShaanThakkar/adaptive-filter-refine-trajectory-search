@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data and distance matrices (downloaded by 00_setup.sh, too big for GitHub)
+data/
+prep/
+*_distance_matrix_result
+traj_list
+*.pkl
+
+# Embeddings, candidate lists and trained models
+*.npy
+*.npz
+*.pt
+*.pth
+
+# Code we clone and patch, not ours to redistribute
+ConvTraj/
+SIMformer/
+
+# Result bundles and cluster logs
+*.tar.gz
+slurm-*.out
+*.out
+*.err
+logs/
+
+# Secrets and local settings
+.env
