@@ -55,8 +55,6 @@ At the same 99% accuracy (HR@10), compared with the best fixed budget:
 |---|---|---|
 | `1_server_pipeline/` | Setup, data, ConvTraj training, exact distances, all experiments, figures | A SLURM GPU cluster (we used the GSU cluster) |
 | `2_extra_analysis/` | Small scripts run afterwards on the results: fair same-accuracy comparison and extra figures | Any computer with Python, numpy, pandas, matplotlib |
-| `results/` | Small result tables (CSV, JSON) used in the report | – |
-
 Main files in `1_server_pipeline/`:
 
 | File | Purpose |
